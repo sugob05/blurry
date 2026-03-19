@@ -1,0 +1,7 @@
+# Dependencies required by examples/CLI/main.py and the blurry_light helpers it uses.
+pandas
+openpyxl
+numpy
+opencv-python
+pillow
+python-magic
